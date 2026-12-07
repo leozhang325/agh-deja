@@ -1,0 +1,41 @@
+{
+  "name": "@leozhang325/deja",
+  "version": "0.25.3",
+  "description": "AGH community plugin exposing deja's local session-memory commands as tools.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "package.json"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "agh",
+    "deja",
+    "memory",
+    "recall",
+    "session-history",
+    "agent-memory",
+    "local-first"
+  ],
+  "engines": {
+    "node": ">=18",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "name": "agh-deja",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
